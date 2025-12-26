@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrer guidence</title>
+  <link rel="stylesheet" href="../CSS_Files/homepage.css">
+</head>
+<body>
+  
+  <header class="header">
+    <img src="../Images/WhatsApp Image 2025-11-07 at 16.54.28_affa213a.jpg" alt="KL Job Portal Logo" class="logo">
+    
+     <div class="color-picker">
+                <div class="color-btn" style="background-color: #3B0A0A;" onclick="jai('#3B0A0A')"></div>
+                <div class="color-btn" style="background-color: #2E2E2E;" onclick="jai('#2E2E2E')"></div>
+                <div class="color-btn" style="background-color: #0B3D2E;" onclick="jai('#0B3D2E')"></div>
+                <div class="color-btn" style="background-color: #1F3C88;" onclick="jai('#1F3C88')"></div>
+            </div>
+  </header>
+
+
+  <div class="main-container">
+    
+    <aside class="left-panel" id="left-panel">
+      <ul>
+        <li><a href="./homepage.html" target="_blank">Home</a></li>
+        <li><a href="./Career_path.html" target="_blank">Carrer path</a></li>
+        <li><a href="./admin.html">Admin</a></li>
+        <li><a href="./Resources.html" target="_blank">Resources</a></li>
+        <li><a href="./Contact.html" target="_blank">Contact</a></li>
+        <li><a href="./login.html" target="_blank">Login/Signup</a></li>
+      </ul>
+    </aside>
+
+    <section class="right-panel" id="right-panel">
+      <div class="hero-text">
+        <h1>Carrer Xplore</h1>
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Name">
+        <select>
+          <option>Matric</option>
+          <option>Intermediate</option>
+          <option>Poltechnic</option>
+          <option>Under Graduate</option>
+          <option>Post Graduate</option>
+          <option>Other</option>
+        </select>
+        <input type="text" placeholder="College">
+        <button class="search-btn">Search</button>
+      </div>
+    </section>
+  </div>
+
+  
+  <footer class="footer">
+    © - Career Guidance by Team 7
+  </footer>
+
+   <script>
+    function jai(color)
+          {
+              document.getElementById('left-panel').style.backgroundColor=color;
+              document.getElementById('right-panel').style.backgroundColor=color;
+              document.getElementById('bg').style.backgroundColor=color;
+              document.getElementById('right-panel').style.backgroundColor=color;
+          }
+  </script>
+</body>
+</html>

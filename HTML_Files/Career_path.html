@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrer guidence</title>
+  <link rel="stylesheet" href="../CSS_Files/Career_path.css">
+</head>
+<body>
+  
+  <header class="header">
+    <img src="../Images/WhatsApp Image 2025-11-07 at 16.54.28_affa213a.jpg" alt="KL Job Portal Logo" class="logo">
+     
+     <div class="color-picker">
+                <div class="color-btn" style="background-color: #3B0A0A;" onclick="jai('#3B0A0A')"></div>
+                <div class="color-btn" style="background-color: #2E2E2E;" onclick="jai('#2E2E2E')"></div>
+                <div class="color-btn" style="background-color: #0B3D2E;" onclick="jai('#0B3D2E')"></div>
+                <div class="color-btn" style="background-color: #1F3C88;" onclick="jai('#1F3C88')"></div>
+            </div>
+  </header>
+
+
+  <div class="main-container" id="main-container">
+    
+    <aside class="left-panel" id="left-panel">
+      <ul>
+        <li><a href="./homepage.html" target="_blank">Home</a></li>
+        <li><a href="./Career_path.html" target="_blank">Carrer path</a></li>
+        <li><a href="./admin.html">Admin</a></li>
+        <li><a href="./Resources.html" target="_blank">Resources</a></li>
+        <li><a href="./Contact.html" target="_blank">Contact</a></li>
+        <li><a href="./login.html" target="_blank">Login/Signup</a></li>
+      </ul>
+    </aside>
+
+    <section class="right-panel" id="right-panel">
+      <h1>Career Xplore</h1>
+          <div class="buttons">
+
+        <button onclick="showCourses('tenth')">10th Class</button>
+        <button onclick="showCourses('inter')">Intermediate</button>
+        <button onclick="showCourses('btech')">B.Tech</button>
+    </div>
+    <div class="content">
+        <div id="tenth" class="course-box">
+            <h2>Courses After 10th</h2>
+            <ul>
+                <li>MPC</li>
+                <li>BIPC</li>
+                <li>Science (PCM / PCB)</li>
+                <li>Commerce</li>
+                <li>Arts</li>
+                <li>Diploma Courses</li>
+                <li>ITI Courses</li>
+            </ul>
+        </div>
+        <div id="inter" class="course-box">
+            <h2>Courses After Intermediate</h2>
+            <ul>
+                <li>B.Sc</li>
+                <li>B.Com</li>
+                <li>B.A</li>
+                <li>MBBS</li>
+                <li>B.Pharmacy</li>
+            </ul>
+        </div>
+        <div id="btech" class="course-box">
+            <h2>B.Tech Courses</h2>
+            <ul>
+                <li>Computer Science (CSE)</li>
+                <li>Artificial Intelligence</li>
+                <li>Data Science</li>
+                <li>Mechanical Engineering</li>
+                <li>Civil Engineering</li>
+                <li>Electrical Engineering</li>
+                <li>Electronics (ECE)</li>
+            </ul>
+        </div>
+    </div>
+    </section>
+  </div>
+
+  
+  <footer class="footer">
+    © - Career Guidance by Team 7
+  </footer>
+
+    <script src="../JS_Files/Career_path.js"></script>
+</body>
+</html>
